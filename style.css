@@ -5,3 +5,7 @@
 .tabs a[hidden]{display:none!important}.brand-logo{flex-shrink:0;display:block;background:#fff;border-radius:12px;padding:5px;filter:none;}
 
 .place-card{background:#edf5eb;border:1px solid #d5e7d2;border-left:4px solid var(--forest);border-radius:12px;padding:14px 16px;margin:14px 0}.place-card .label,.place-card small{display:block;color:var(--muted);font-size:13px}.place-card strong{display:block;font-size:clamp(20px,4vw,26px);color:var(--forest);overflow-wrap:anywhere}.place-card small{margin-top:4px}
+
+.tabs{grid-template-columns:repeat(2,1fr)}
+.pin.numbered-bus{width:auto;min-width:58px;height:30px;padding:0 8px;border:2px solid white;border-radius:9px;color:white;font-size:13px;font-weight:800;white-space:nowrap;box-shadow:0 2px 7px #0005;display:flex;align-items:center;justify-content:center;}
+.bus-card .place-card{margin:8px 0;overflow-wrap:anywhere;}
